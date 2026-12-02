@@ -2,7 +2,7 @@
 
 ```text
 +------------------------------------------------------------------------------+
-|  SXFIYAN // SYSTEMS SECURITY · OPEN-SOURCE INFRASTRUCTURE · P2P CRYPTO       |
+|  SXFIYAN // SYSTEMS SECURITY · AI SECURITY RESEARCH · OSINT · OPEN SOURCE    |
 +------------------------------------------------------------------------------+
 ```
 
@@ -16,11 +16,11 @@
 
 I build **free, open-source, local-first alternatives** to closed-source software.
 
-Proprietary tools hide how they work, lock your data behind paywalls, and force cloud dependencies where none are needed. Software should be inspectable, self-hostable, and owned by the person running it.
+Proprietary tools hide how they work, lock your data behind paywalls, and force cloud dependencies where none are needed. Software and research should be inspectable, self-hostable, and owned by the person running it.
 
 - **Principle 1:** No unnecessary cloud relays, accounts, or telemetry.
 - **Principle 2:** Security through verifiable cryptography and open source code, never obscurity.
-- **Principle 3:** Minimal resource usage. Native binaries over bloated runtimes.
+- **Principle 3:** Minimal resource usage. Local-first execution over bloated cloud stacks.
 
 ---
 
@@ -29,14 +29,14 @@ Proprietary tools hide how they work, lock your data behind paywalls, and force 
 ```ini
 [operator]
 handle        = sxfiyan
-domain        = systems_security, p2p_networking, digital_forensics, osint
-languages     = Rust, Python, C, Shell
-targets       = macOS (AppKit / launchd), Linux (systemd)
+domain        = systems_security, ai_security_research, osint, digital_forensics
+languages     = Python, C, Shell
+targets       = macOS, Linux
 stance        = open-source alternative advocate
 
 [design_rules]
 architecture  = peer-to-peer, local-first, zero-trust
-verification  = mutual TLS (rustls), X.509 cert pinning, BLAKE3
+verification  = mutual TLS, X.509 cert pinning, BLAKE3
 interface     = deterministic CLI + low-noise native UI
 ```
 
@@ -46,7 +46,7 @@ interface     = deterministic CLI + low-noise native UI
 
 Every repository below is public and inspectable.
 
-| ID | Repository | Language | Purpose & Technical Notes |
+| ID | Repository | Stack | Purpose & Technical Notes |
 | :--- | :--- | :--- | :--- |
 | `01` | **[`personal-mesh`](https://github.com/sxfiyan/personal-mesh)** | `Rust` · `Obj-C` | End-to-end encrypted personal device mesh for macOS & Linux. Zero cloud dependencies, `~12 MB` RSS, TCP `53717`, `rustls` mTLS, 6-digit BLAKE3 SAS pairing, 64 KB resumable chunked transfers, `~/Mesh` sync, and a native AppKit Dynamic Island HUD. |
 | `02` | **[`connect`](https://github.com/sxfiyan/connect)** | `Rust` · `AppKit` | Companion/evolution of the Personal Mesh control surface and daemon workspace. |
@@ -56,24 +56,23 @@ Every repository below is public and inspectable.
 
 ---
 
-## `0x03` // TECHNICAL_DOMAINS
+## `0x03` // RESEARCH_&_TECHNICAL_DOMAINS
 
 ```text
-01. CRYPTOGRAPHY & P2P TRANSPORT
-    ├── Mutual TLS (rustls) with pinned peer certificates
-    ├── BLAKE3 Short Authentication Strings (6-digit MitM verification)
-    ├── Auto-routing: local LAN (mDNS) -> Tailscale overlay (100.x.y.z)
-    └── Path traversal & frame-size hardening (MAX_FRAME_SIZE = 16 MiB)
+01. AI SECURITY & RESEARCH
+    ├── Adversarial robustness, LLM/agent threat modeling & safety boundaries
+    ├── Local-first AI workflows & privacy-preserving inference
+    └── Evaluating failure modes, prompt/tool injection & model exposure
 
-02. SECURITY, FORENSICS & OSINT
+02. OSINT, FORENSICS & SECURITY
+    ├── Open-source intelligence (OSINT) gathering, correlation & verification
     ├── Host artifact parsing & deterministic timeline reconstruction
-    ├── Network auditing, enumeration & vulnerability verification
-    └── Open-source replacements for proprietary security tooling
+    └── Network auditing, enumeration & open-source security tooling
 
-03. SYSTEMS ENGINEERING
-    ├── Multi-crate Rust workspaces & low-level C utilities
-    ├── Native OS daemon integration (launchd / systemd)
-    └── Python automation & security scripting
+03. SYSTEMS & INFRASTRUCTURE
+    ├── Zero-trust P2P transport (mTLS, cert pinning, BLAKE3 SAS, Tailscale/mDNS)
+    ├── Python & C security/automation scripting
+    └── macOS & Linux local daemon workflows
 ```
 
 ---
