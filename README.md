@@ -1,69 +1,66 @@
-<div align="center">
-
 ```text
-+------------------------------------------------------------------------------+
-|  SXFIYAN // SYSTEMS SECURITY · AI SECURITY RESEARCH · OSINT · OPEN SOURCE    |
-+------------------------------------------------------------------------------+
+SXFIYAN(1)                    Operator Manual                   SXFIYAN(1)
 ```
 
 > *"culture shouldn't exist only for those who can afford it."*
 
-</div>
-
 ---
 
-## `0x00` // MANIFESTO
+### `NAME`
+```text
+    sxfiyan — systems security, AI security & OSINT researcher, open-source builder
+```
 
+### `SYNOPSIS`
+```text
+    sxfiyan [--open-source] [--local-first] [--zero-trust] [TARGET...]
+```
+
+### `DESCRIPTION`
 I build **free, open-source, local-first alternatives** to closed-source software.
 
-Proprietary tools hide how they work, lock your data behind paywalls, and force cloud dependencies where none are needed. Software and research should be inspectable, self-hostable, and owned by the person running it.
-
-- **Principle 1:** No unnecessary cloud relays, accounts, or telemetry.
-- **Principle 2:** Security through verifiable cryptography and open source code, never obscurity.
-- **Principle 3:** Minimal resource usage. Local-first execution over bloated cloud stacks.
-
----
-
-## `0x01` // SPECIFICATION
-
-```ini
-[operator]
-handle        = sxfiyan
-domain        = systems_security, ai_security_research, osint, digital_forensics
-languages     = Python, C, Shell
-targets       = macOS, Linux
-stance        = open-source alternative advocate
-
-[design_rules]
-architecture  = peer-to-peer, local-first, zero-trust
-verification  = mutual TLS, X.509 cert pinning, BLAKE3
-interface     = deterministic CLI + low-noise native UI
-```
-
----
-
-## `0x02` // RESEARCH_&_TECHNICAL_DOMAINS
+Proprietary tools hide how they work, lock user data behind paywalls, and enforce cloud dependencies where none are needed. Software and research should be inspectable, self-hostable, and owned by the person running it.
 
 ```text
-01. AI SECURITY & RESEARCH
-    ├── Adversarial robustness, LLM/agent threat modeling & safety boundaries
-    ├── Local-first AI workflows & privacy-preserving inference
-    └── Evaluating failure modes, prompt/tool injection & model exposure
-
-02. OSINT, FORENSICS & SECURITY
-    ├── Open-source intelligence (OSINT) gathering, correlation & verification
-    ├── Host artifact parsing & deterministic timeline reconstruction
-    └── Network auditing, enumeration & open-source security tooling
-
-03. SYSTEMS & INFRASTRUCTURE
-    ├── Zero-trust P2P transport (mTLS, cert pinning, BLAKE3 SAS, Tailscale/mDNS)
-    ├── Python & C security/automation scripting
-    └── macOS & Linux local daemon workflows
+    [rule 0]  No unnecessary cloud relays, accounts, or telemetry.
+    [rule 1]  Security through verifiable cryptography and open code, never obscurity.
+    [rule 2]  Minimal resource usage. Local execution over bloated cloud stacks.
 ```
 
----
+### `OPTIONS`
+```text
+    --ai-security
+        Researching adversarial robustness, LLM/agent threat modeling,
+        prompt/tool injection, and privacy-preserving local inference.
 
-## `0x03` // TELEMETRY
+    --osint
+        Open-source intelligence gathering, entity correlation,
+        verification pipelines, and automated target analysis.
+
+    --forensics
+        Host artifact parsing, deterministic timeline reconstruction,
+        network auditing, and open-source security tooling.
+
+    --systems
+        Zero-trust peer-to-peer transport (mTLS, X.509 cert pinning,
+        BLAKE3 verification) and native macOS / Linux daemon workflows.
+
+    --languages=LIST
+        Python, C, Shell
+
+    --targets=OS
+        macOS, Linux
+```
+
+### `ENVIRONMENT`
+```ini
+ARCHITECTURE  = peer-to-peer, local-first, zero-trust
+VERIFICATION  = mutual TLS, X.509 cert pinning, BLAKE3
+INTERFACE     = deterministic CLI + low-noise native UI
+STANCE        = open-source alternative advocate
+```
+
+### `TELEMETRY`
 
 <div align="center">
 
@@ -72,8 +69,13 @@ interface     = deterministic CLI + low-noise native UI
 
 </div>
 
+### `EXIT STATUS`
+```text
+    0    Source is open. Inspect everything.
+```
+
 ---
 
 ```text
-[EOF] // source is open. inspect everything.
+sxfiyan(1)                     local-first                      SXFIYAN(1)
 ```
