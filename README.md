@@ -42,21 +42,7 @@ interface     = deterministic CLI + low-noise native UI
 
 ---
 
-## `0x02` // PUBLIC_REPOSITORIES
-
-Every repository below is public and inspectable.
-
-| ID | Repository | Stack | Purpose & Technical Notes |
-| :--- | :--- | :--- | :--- |
-| `01` | **[`personal-mesh`](https://github.com/sxfiyan/personal-mesh)** | `Rust` · `Obj-C` | End-to-end encrypted personal device mesh for macOS & Linux. Zero cloud dependencies, `~12 MB` RSS, TCP `53717`, `rustls` mTLS, 6-digit BLAKE3 SAS pairing, 64 KB resumable chunked transfers, `~/Mesh` sync, and a native AppKit Dynamic Island HUD. |
-| `02` | **[`connect`](https://github.com/sxfiyan/connect)** | `Rust` · `AppKit` | Companion/evolution of the Personal Mesh control surface and daemon workspace. |
-| `03` | **[`investigator-dashboard`](https://github.com/sxfiyan/investigator-dashboard)** | `Security` | Structured dashboard for triaging investigative artifacts and forensic telemetry. |
-| `04` | **[`terminal`](https://github.com/sxfiyan/terminal)** | `CLI` | Minimal terminal tooling and command-line workflow utilities. |
-| `05` | **[`n8n-workflows`](https://github.com/sxfiyan/n8n-workflows)** | `JSON` | Open collection of self-hostable automation workflows. |
-
----
-
-## `0x03` // RESEARCH_&_TECHNICAL_DOMAINS
+## `0x02` // RESEARCH_&_TECHNICAL_DOMAINS
 
 ```text
 01. AI SECURITY & RESEARCH
@@ -77,7 +63,7 @@ Every repository below is public and inspectable.
 
 ---
 
-## `0x04` // TELEMETRY
+## `0x03` // TELEMETRY
 
 <div align="center">
 
